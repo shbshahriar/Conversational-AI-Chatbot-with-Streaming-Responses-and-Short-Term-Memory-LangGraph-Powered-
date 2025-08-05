@@ -1,0 +1,10 @@
+langgraph
+langchain
+google-generativeai
+chromadb
+faiss-cpu
+python-dotenv
+rich
+graphviz 
+langchain-google-genai
+streamlit
